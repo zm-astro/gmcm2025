@@ -1,0 +1,31 @@
+# 设置默认图形大小
+figure.figsize: 4,3
+
+# 设置默认 dpi
+figure.dpi: 1c00
+
+# 设置图床背景为透明
+figure.facecolor: none
+
+# 设置子图背景为透明
+axes.facecolor: none
+
+# 设置默认线条宽度
+lines.linewidth: 1.2
+
+# 设置默认字体
+font.family: serif, sans-serif
+font.serif : Times New Roman
+font.sans-serif: Microsoft YaHei, Arial
+
+# 设置全局字体大小
+font.size : 14
+
+#启用Latex渲染
+text.usetex : True
+
+# 设置默认颜色主题
+axes.prop_cycle: cycler('color', ['0173bc', '2ca02c', 'ff7f0e', 'd83132', 'edb021', '7e2e8f', 'd9541b', 'd62728', '8c564b', 'e377c2', '7f7f7f', 'bcbd22', '17becf'])
+
+# 设置默认线条样式
+lines.linestyle: -
